@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate with the [HKUST NLP Group](https://cse.hkust.edu.hk/) in the Department of Computer Science, Hong Kong University of Science and Technology, where I am advised by Professor Junxian He. I received my B.Eng. degree from Shanghai Jiao Tong University in June 2024. My research focuses on natural language processing and machine learning, including LLM reasoning and reinforcement learning, hallucination in vision-language models, and LLM truthfulness and interpretability.
+I am a first-year Ph.D. candidate with the HKUST NLP Group in the Department of Computer Science, Hong Kong University of Science and Technology, where I am advised by Professor Junxian He. I received my B.Eng. degree from Shanghai Jiao Tong University in June 2024. My research focuses on natural language processing and machine learning, including LLM reasoning and reinforcement learning, hallucination in vision-language models, and LLM truthfulness and interpretability.
 
 # Education
 
